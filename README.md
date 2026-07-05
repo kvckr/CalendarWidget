@@ -6,7 +6,7 @@ Requires **Android 16+** (API 36).
 
 ## Install
 
-Download the latest APK from [Releases](../../releases) and sideload it. Release APKs are debug-signed — intended for sideloading, not app stores.
+Download the latest APK from [Releases](../../releases) and sideload it.
 
 ## Build
 

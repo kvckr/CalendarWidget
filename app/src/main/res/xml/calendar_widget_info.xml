@@ -3,7 +3,7 @@
     android:minWidth="110dp"
     android:minHeight="110dp"
     android:updatePeriodMillis="1800000"
-    android:previewImage="@android:drawable/ic_menu_add"
+    android:previewImage="@mipmap/ic_launcher"
     android:description="@string/calendar_widget_description"
     android:resizeMode="horizontal|vertical"
     android:widgetCategory="home_screen"
