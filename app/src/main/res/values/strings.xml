@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Calendar Widget</string>
+    <string name="calendar_widget_description">Month calendar widget. Tap to open your calendar app.</string>
+</resources>
