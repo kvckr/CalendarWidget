@@ -118,7 +118,7 @@ private class CalendarBitmapRenderer(
             columnStart + (columnEnd - columnStart) * index / 6f
 
         paint.typeface = Typeface.create("sans-serif", Typeface.BOLD)
-        paint.textSize = widthF * 0.088f
+        paint.textSize = widthF * 0.082f
         paint.color = ACCENT_RED
         paint.textAlign = Paint.Align.LEFT
         val month = yearMonth.month
@@ -127,7 +127,7 @@ private class CalendarBitmapRenderer(
         canvas.drawText(month, widthF * 0.108f, heightF * 0.17f, paint)
 
         paint.typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
-        paint.textSize = widthF * 0.068f
+        paint.textSize = widthF * 0.063f
         paint.textAlign = Paint.Align.CENTER
         val weekLabelBaseline = heightF * 0.285f
         listOf("M", "T", "W", "T", "F", "S", "S").forEachIndexed { index, label ->
@@ -145,8 +145,8 @@ private class CalendarBitmapRenderer(
         } else {
             0f
         }
-        val dayTextSize = widthF * 0.083f
-        val markerDiameter = widthF * 0.115f
+        val dayTextSize = widthF * 0.077f
+        val markerDiameter = widthF * 0.107f
 
         for (day in 1..daysInMonth) {
             val dayIndex = firstDayOffset + day - 1
