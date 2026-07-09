@@ -112,8 +112,8 @@ private class CalendarBitmapRenderer(
 
         // Text sizes and the grid are fractions of the widget width, measured off the
         // reference iOS widget, so the look holds at any widget size.
-        val columnStart = widthF * 0.112f
-        val columnEnd = widthF * 0.888f
+        val columnStart = widthF * 0.135f
+        val columnEnd = widthF * 0.865f
         fun columnCenter(index: Int): Float =
             columnStart + (columnEnd - columnStart) * index / 6f
 
@@ -124,7 +124,7 @@ private class CalendarBitmapRenderer(
         val month = yearMonth.month
             .getDisplayName(JavaTextStyle.FULL_STANDALONE, Locale.forLanguageTag("ru-RU"))
             .uppercase(Locale.forLanguageTag("ru-RU"))
-        canvas.drawText(month, widthF * 0.085f, heightF * 0.17f, paint)
+        canvas.drawText(month, widthF * 0.108f, heightF * 0.17f, paint)
 
         paint.typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
         paint.textSize = widthF * 0.068f
